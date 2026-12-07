@@ -1,6 +1,6 @@
 # Balancán & Tren Maya
 
-Destination page for **Balancán, Tabasco** and its connection to the Tren Maya, built by my team as part of [Explore Tabasco](https://github.com/clatza/tabasco-tourism-final), a tourism website for international visitors during the **FIFA World Cup 2026** (English Access Scholarship Program, U.S. Embassy in Mexico).
+Destination page for **Balancán, Tabasco** and its connection to the Tren Maya, built by my team as part of [Explore Tabasco](https://github.com/clatza/explore-tabasco), a tourism website for international visitors during the **FIFA World Cup 2026** (English Access Scholarship Program, U.S. Embassy in Mexico).
 
 **Live site:** https://sites.google.com/view/explore-tabasco-2026/home
 
